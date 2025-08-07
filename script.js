@@ -81,12 +81,12 @@ function alterarImagem(codigoImagem) {
   // caminho para alterar imagens: Imagem central inicial = 2  //
 
   if (codigoImagem == 1) {
-    return "./assets/imagem-1.png";
+    return "assets/imagem-1.png";
   }
   if (codigoImagem == 2) {
-    return "./assets/imagem-2.png";
+    return "assets/imagem-2.png";
   }
   if (codigoImagem == 3) {
-    return "./assets/imagem-3.png";
+    return "assets/imagem-3.png";
   }
 }
