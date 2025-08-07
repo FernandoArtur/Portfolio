@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* elementos about */
+
+.div-container-sobre {
+    display: flex;
+    justify-content: center;
+    background-color: #1a1311;
+    color: white;
+}
+
+.div-container-secao-sobre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    font-family: Montserrat;
+}
+
+.div-container-titulo-sobre {
+    width: 78%;
+    display: flex;
+    justify-content: center;
+}
+
+.div-container-titulo-sobre h2 {
+    padding-bottom: 1.5rem;
+}
+
+.container-secao-sobre {
+    width: 85%;
+    display: flex;
+    border: solid;
+    border-left: 0px;
+    border-right: 0px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    gap: 1rem;
+    max-width: 1224px;
+}
+
+.container-texto-sobre {
+    width: 50%;
+}
+
+.container-texto-sobre h3 {
+    font-size: 1rem;
+    text-align: justify;
+    font-family: Montserrat;
+    font-weight: normal;
+    line-height: 1.6;
+}
+
+.container-imagem-sobre {
+    width: 30%;
+}
+
+.foto-pessoal {
+
+    /* increments of 86 */
+
+    width: 301px;
+    height: 301px;
+    border-radius: 50%;
+}
+
+@media only screen and (max-width: 1000px) {
+    .container-secao-sobre {
+        flex-direction: column-reverse;
+        width: 90%;
+    }
+    .container-texto-sobre {
+        width: 90%;
+    }
+    .container-imagem-sobre {
+        display: flex;
+        justify-content: center;
+        width: 90%;
+        padding-bottom: 1.5rem;
+    }
+}
+
+.div-container-titulo-skills h2 {
+    padding-bottom: 1.5rem;
+    padding-top: 3rem;
+}
+
+/* Elementos */
+
+.div-container-carrossel {
+    display: flex;
+    justify-content: center;
+    background-color: #1a1311;
+}
+
+.container-titulo-carrossel h2 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-principal-carrossel {
+    width: 85%;
+    background-color: #1a1311;
+    padding-bottom: 4.5rem;
+    padding-top: 1.5rem;
+}
+
+.container-carrossel {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.botao-carrossel {
+    border: none;
+    background-color: transparent;
+}
+
+.botao-carrossel i {
+    color: white;
+    font-size: 2.25rem;
+    transition: 0.3s;
+}
+
+.botao-carrossel i:hover {
+    transition-timing-function: linear;
+    opacity: 0.5;
+}
+
+.container-animacao-imagem {
+    background-color: #1a1311;
+}
+
+#imagemPrincipal {
+    width: 280px;
+    height: 350px;
+}
+
+#imagemInicial, #imagemFinal {
+    width: 150px;
+    height: 175px;
+}
+
+/* Responsividade */
+
+@media screen and (max-width: 980px) {
+    .container-principal-carrossel {
+        width: 90%;
+    }
+    #imagemPrincipal {
+        width: 200px;
+        height: 250px;
+    }
+
+#imagemInicial, #imagemFinal {
+        width: 150px;
+        height: 175px;
+    }
+}
+
+@media screen and (max-width: 740px) {
+    #imagemInicial, #imagemFinal {
+        display: none;
+    }
+    .container-carrossel {
+        gap: 0.5rem;
+    }
+}
+
+/* Animações */
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  5% { opacity: 0.95; }
+  10% { opacity: 0.90; }
+  15% { opacity: 0.85; }
+  20% { opacity: 0.80; }
+  25% { opacity: 0.75; }
+  30% { opacity: 0.70; }
+  35% { opacity: 0.65; }
+  40% { opacity: 0.60; }
+  45% { opacity: 0.55; }
+  50% { opacity: 0.50; }
+  55% { opacity: 0.45; }
+  60% { opacity: 0.40; }
+  65% { opacity: 0.35; }
+  70% { opacity: 0.30; }
+  75% { opacity: 0.25; }
+  80% { opacity: 0.20; }
+  85% { opacity: 0.15; }
+  90% { opacity: 0.10; }
+  95% { opacity: 0.05; }
+  100% { opacity: 0; }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  5% { opacity: 0.05; }
+  10% { opacity: 0.10; }
+  15% { opacity: 0.15; }
+  20% { opacity: 0.20; }
+  25% { opacity: 0.25; }
+  30% { opacity: 0.30; }
+  35% { opacity: 0.35; }
+  40% { opacity: 0.40; }
+  45% { opacity: 0.45; }
+  50% { opacity: 0.50; }
+  55% { opacity: 0.55; }
+  60% { opacity: 0.60; }
+  65% { opacity: 0.65; }
+  70% { opacity: 0.70; }
+  75% { opacity: 0.75; }
+  80% { opacity: 0.80; }
+  85% { opacity: 0.85; }
+  90% { opacity: 0.90; }
+  95% { opacity: 0.95; }
+  100% { opacity: 1; }
+}
+
+.esvaecer {
+    animation: fadeOut 0.35s linear forwards;
+}
+
+.aparecer {
+    animation: fadeIn 0.35s ease forwards;
+}
+
+/* elementos skills */
+
+.div-container-skills {
+    display: flex;
+    justify-content: center;
+    background-color: #F8F8FF;
+}
+
+.container-skills {
+    width: 85%;
+    padding-bottom: 3rem;
+    padding-top: 3rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.div-skill {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    border: 2px solid black;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    width: 10rem;
+}
+
+.div-skill i {
+    font-size: 5rem;
+}
+
+.div-skill h2 {
+    font-size: 1rem;
+    font-family: sans-serif;
+    text-transform: uppercase;
+}
+
+/* Responsividade */
+
+@media screen and (max-width: 980px) {
+    .container-skills {
+        width: 90%;
+    }
+    .div-skill {
+        width: 7.5rem;
+    }
+    .div-skill i {
+        font-size: 3.75rem;
+    }
+    .div-skill h2 {
+        font-size: 1rem;
+    }
+}
+
+/* Footer */
+
+footer {
+    height: 10rem;
+    display: flex;
+    background-color: #1a1311;
+    justify-content: center;
+}
+
+footer div {
+    color: white;
+    font-size: 2.5rem;
+}
+
+.footer-container {
+    width: 80%;
+    display: flex;
+}
+
+.footer-navegador {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+}
+
+@media only screen and (max-width: 500px) {
+    .container-link-footer a i {
+        font-size: 2rem;
+    }
+    .footer-navegador {
+        gap: 5rem;
+    }
+}
+
+.container-link-footer a i {
+    transition: 0.3s;
+}
+
+.container-link-footer a i:hover {
+    font-size: 3rem;
+    transition: 0.3s;
+    transition-timing-function: ease;
+}
+
+.container-link-footer {
+    width: 5%;
+    height: 35%;
+}
+
+.container-link-footer a:link, .container-link-footer a:visited {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+  }

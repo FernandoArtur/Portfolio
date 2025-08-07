@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- About -->
+
+    <main>
+        <div class="div-container-sobre">
+            <div class="div-container-secao-sobre">
+                <div class="div-container-titulo-sobre">
+                    <h2>Sobre mim</h2>
+                </div>
+                <div class="container-secao-sobre">
+                    <div class="container-texto-sobre"><h3>Olá! Sou o Fernando, tenho 25 anos, desenvolvedor front-end e designer digital. Tenho experiência criando soluções digitais que combinam desenvolvimento de software com design de interfaces. Meu foco é entregar experiências funcionais, intuitivas e visualmente atraentes, sempre unindo tecnologia e estética.<br><br>Sou movido por criatividade, pensamento crítico e curiosidade constante por novas tecnologias. Gosto de trabalhar em projetos que desafiem meu raciocínio e me permitam evoluir como profissional.<br><br>Pós-graduando em UI/UX Design e sigo aprimorando minhas habilidades em frameworks modernos e ferramentas de design. Seja codando ou desenhando, estou sempre buscando soluções que façam a diferença.</h3></div>
+                    <div class="container-imagem-sobre"><img src="./assets/foto-square.jpg" alt="foto pessoal" class="foto-pessoal"></div>
+                </div>
+                <div class="div-container-titulo-skills">
+                    <h2>Skills</h2>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Drawings -->
+
+        <div class="div-container-carrossel">
+        <section class="container-principal-carrossel">
+            <div class="container-carrossel">
+                <button onclick="MoverCarrossel(false)" class="botao-carrossel"><i class="fa-solid fa-circle-left" id="seta-esquerda"></i></button>
+                <div class="container-animacao-imagens">
+                <img src="/assets/imagem-1.png" alt="Imagem secundaria" id="imagemInicial">
+                </div>
+                <div class="container-animacao-imagens">
+                <img src="/assets/imagem-2.png" alt="Imagem principal" id="imagemPrincipal">
+                </div>
+                <div class="container-animacao-imagens">
+                <img src="/assets/imagem-3.png" alt="Imagem secundaria" id="imagemFinal">
+                </div>
+                <button onclick="MoverCarrossel(true)" class="botao-carrossel"><i class="fa-solid fa-circle-right"></i></button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Skills -->
+
+    <section>
+        <div class="div-container-skills">
+            <div class="container-skills">
+                <div class="div-skill">
+                    <i class="fa-brands fa-html5"></i>
+                    <h2>HTML5</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-css"></i>
+                    <h2>CSS</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-js"></i>
+                    <h2>Javascript</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-react"></i>
+                    <h2>React</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-python"></i>
+                    <h2>Python</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-figma"></i>
+                    <h2>Figma</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-angular"></i>
+                    <h2>Angular</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-solid fa-database"></i>
+                    <h2>Database</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-vuejs"></i>
+                    <h2>Vue</h2>
+                </div>
+                <div class="div-skill">
+                    <i class="fa-brands fa-node-js"></i>
+                    <h2>Node</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-navegador">
+                <div class="container-link-footer"><a href="https://github.com/FernandoArtur" target="_blank"><i class="fa-brands fa-github"></i></a></div>
+                <div class="container-link-footer"><a href="https://www.linkedin.com/in/fernandonepomuceno/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></div>
+                <div class="container-link-footer"><a href="https://www.behance.net/fernandnepomuc2" target="_blank"><i class="fa-brands fa-behance"></i></a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
